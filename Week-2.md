@@ -33,7 +33,7 @@ Ik heb zelf een fitbit horloge en het zou leuk zijn als ik mijn eigen gezondheid
 #### Gekozen API
 Op basis van mijn onderzoek en feedback, heb ik gekozen voor de ticketmaster api. Omdat je hier veel mogelijkheden hebt om een visualisatie te maken, vergeleken met Ayrshare API. Ook heeft ticketmaster een goede gedocumenteerde documentatie over hun API key, hoe hun dataset is opgebouwd en ook hoe je kan zoeken naar een bepaalde dataset. Terwijl bij de andere twee api dit niet het geval is. <br>
 
-**ideeën** <br>
+### Concept ideeën <br>
 Concept 1
 * Zoeken op artiest namen waarbij aankomende events van dat artiest getoont worden en de locatie van de events op een kaart.
 
