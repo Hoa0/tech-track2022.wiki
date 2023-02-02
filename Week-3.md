@@ -52,3 +52,8 @@ getData(endpoint);
 
 ## Vrijdag
 Les gekregen over d3 events, de join() met daarin enter(), update() en exit(). Verder geoefend met d3, hoe ik iets visueel kan weergeven.
+Voor de eindopdracht wil ik locaties van events willen laten tonen op een map, hiervoor heb ik eerst met een standaard dataset gebruikt. om te kijken hoe dit werk en of dit makkelijk te implementeren 
+
+<p align="center">
+<img src=" " width="200">
+</p>
