@@ -17,3 +17,38 @@ Wiemer - bedrijf: Clarify, director interaction
 * design → consultancy → tech
 * PBL - nature based solution (voorbeeld case): toekomst oplossingen voorbeelden maken, klimaat, natuurlijke oplossingen creëren, doelgroep → leken
 * 1 informatieanalyse (klant wereld, mindmap, briefing)→ 2 structuurschema (tabellen koppelen, inhoudelijke visueel, angle, framing, focus (aansturen), invalshoek bedenken, wat wil je vertellen ) → 3 conceptschetsen (tekst creëren, 2 concepten, ) → 4 visueel ontwerp (typografie, visualiseren) → 5 developer (omgezet in front-end) = 5 fases
+
+## Donderdag
+Vandaag heb ik data van de api kunnen ophalen door middel van een fetch methode.
+```JavaScript
+function getData(key) {
+    fetch(key)
+        .then((res) => res.json())
+        .then((data) => {
+            console.log(data?._embedded?.events)//priceRanges
+            // console.log(data._embedded.venues) //console.log object in zijn geheel
+            //     return data._embedded.venues.map((venueLocation) => {
+            //         console.log(data?._embedded?.venues);
+            //         return {
+            //             name: venueLocation?.name,
+            //             location: venueLocation?.location,
+            //             address: {
+            //                 address: venueLocation?.address,
+            //                 city: venueLocation?.city.name,
+            //                 country: venueLocation?.country,
+            //                 state: venueLocation?.state
+            //             }
+            //         };
+            //     });
+            // })
+            // .then((data) => {
+            //     console.log(data);
+            //     return data;
+        });
+}
+
+getData(endpoint);
+```
+
+## Vrijdag
+Les gekregen over d3 events, de join() met daarin enter(), update() en exit(). Verder geoefend met d3, hoe ik iets visueel kan weergeven.
