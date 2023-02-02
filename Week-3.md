@@ -24,26 +24,11 @@ Vandaag heb ik data van de api kunnen ophalen door middel van een fetch methode.
 function getData(key) {
     fetch(key)
         .then((res) => res.json())
-        .then((data) => {
-            console.log(data?._embedded?.events)//priceRanges
-            // console.log(data._embedded.venues) //console.log object in zijn geheel
-            //     return data._embedded.venues.map((venueLocation) => {
-            //         console.log(data?._embedded?.venues);
-            //         return {
-            //             name: venueLocation?.name,
-            //             location: venueLocation?.location,
-            //             address: {
-            //                 address: venueLocation?.address,
-            //                 city: venueLocation?.city.name,
-            //                 country: venueLocation?.country,
-            //                 state: venueLocation?.state
-            //             }
-            //         };
-            //     });
-            // })
-            // .then((data) => {
-            //     console.log(data);
-            //     return data;
+           
+             .then((data) => {
+
+             console.log(data);
+             return data;
         });
 }
 
