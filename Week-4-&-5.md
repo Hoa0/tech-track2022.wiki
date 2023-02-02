@@ -6,8 +6,6 @@ GSAP is een tool, een library van JavaScript waarmee elementen kan animeren, zoa
 zorgt voor efficiënte manier om interactie animaties op verschillende apparaten snel werkend te krijgen, waarbij de gebruiker het gevoel krijgt dat alles smooth werkt. 
 bevat veel functies, kan op verschillende browser gebruikt worden.
 
-## Vrijdag
-Voor de eindopdracht zou ik locaties van events willen weergeven op een map, hiervoor heb ik eerst met een standaard dataset gebruikt. om te kijken hoe dit werk en of dit makkelijk te implementeren 
 
 ## Bronnen
 - [GSAP](https://greensock.com/gsap/)
