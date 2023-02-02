@@ -20,7 +20,7 @@ Met de Ayrshare API kan je verschillende social media platformen data’s ophale
 
 Deze Api is goed gedocumenteerd, laat duidelijk zien hoe je data kan opvragen en hoe je berichten kan versturen. Hiermee zou ik een tijdlijn kunnen creëren van wanneer een post zou kunnen plaatsen. Alleen hiermee kan je geen goede visualisatie laten zien en api code ophalen zag er best ingewikkeld uit. Nadat ik feedback hebt gekregen van Laura, is dit geen verstandige api om ermee te werken omdat het lastig te gebruiken is en geen visualisatie kan weergeven.
 
-####Ticketmaster API
+#### Ticketmaster API
 Met de ticketmaster api kan je verschillende gegevens ophalen zoals, zoeken op events, events details etc. De API is goed gedocumenteerd, ze hebben voor elk onderdeel een aparte api beschikbaar gesteld. <br>
 
 Dit zou een interessante datavisualisatie kunnen opleveren, omdat er veel data beschikbaar zijn, zoals locatie van events, prijzen, verschillende genre en details van events. Hier zou je bijvoorbeeld een bubble map kunnen weergeven waar events plaats vinden. Het nadeel van deze api is, dat het een hele uitgebreide datasets heeft. Dit zou nog wel eens lastig kunnen worden met bepaalde data ophalen en dit vervolgens linken met de gewenste data.
