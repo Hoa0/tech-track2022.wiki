@@ -121,10 +121,9 @@ google analystic en algoritme
 
 
 ## Reflectie
-Wat had er beter gekund?
--  
+Wat had er beter gekund? <br>
 
-Waar ben ik trots op?
+Waar ben ik trots op? <br>
 Datasets gevonden die ik interessant vind.
 
 ## Bronnen <br>
