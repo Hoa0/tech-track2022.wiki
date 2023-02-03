@@ -119,6 +119,14 @@ google analystic en algoritme
 * data pushen gmp fb adds
 * op vacature adds uit zetten wanneer het niet populair is, low etc toepassen
 
+
+## Reflectie
+Wat had er beter gekund?
+-  
+
+Waar ben ik trots op?
+Datasets gevonden die ik interessant vind.
+
 ## Bronnen <br>
 * [Vite](https://www.npmjs.com/package/vite)
 * [datasets onderzoek](https://github.com/public-apis/public-apis#data-validation)
