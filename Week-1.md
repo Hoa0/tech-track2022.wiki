@@ -67,6 +67,12 @@ Return
 * .map() aanroepen in een functie, map over items
 * .then, gegevens van een api kunnen manipuleren
 
+## Reflectie
+
+Wat had er beter gekund? <br>
+
+Waar ben ik trots op? <br>
+Bij het maken van mijn huiswerk voor deze week, heb ik verschillende manieren kunnen vinden hoe ik datasets kan op schonen.
 
 
 
