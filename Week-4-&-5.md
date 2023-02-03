@@ -85,5 +85,14 @@ function createCard(naam, datum, genr, foto) {
 }
 ```
 
+## Reflectie
+Wat had er beter gekund?
+Wat meer tijd besteden om beter een visualisatie te kunnen maken, echter is dit wel lastig door stage en nog een bijbaan ernaast.
+
+Waar ben ik trots op?
+Voor events heb ik verschillende data kunnen ophalen zoals, naam, datum event, afbeelding en de genre muziek. Ook het ophalen van locaties waar de events worden gehouden en dit vervolgens latten plotten op een map. 
+
+
 ## Bronnen
 - [GSAP](https://greensock.com/gsap/)
+- [map leaflet](https://leafletjs.com)
