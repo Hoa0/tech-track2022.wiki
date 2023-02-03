@@ -35,10 +35,17 @@ function getData(key) {
 getData(endpoint);
 ```
 
+<img src="https://github.com/Hoa0/tech-track2022/blob/main/public/imgWiki/ticketmasterDataset.png" width="400">
+
 ## Vrijdag
 Les gekregen over d3 events, de join() met daarin enter(), update() en exit(). Verder geoefend met d3, hoe ik iets visueel kan weergeven.
 Voor de eindopdracht wil ik locaties van events willen laten tonen op een map, hiervoor heb ik eerst met een standaard dataset gebruikt. om te kijken hoe dit werk en of dit makkelijk te implementeren 
 
-<p align="center">
-<img src=" " width="200">
-</p>
+
+## Reflectie
+Wat had er beter gekund? <br>
+Meer oefenen met d3 en dit toepassen met de dataset van ticketmaster, echter was mij dit niet gelukt, alleen met lokale datasets.
+
+Waar ben ik trots op? <br>
+d3 oefeningen maken en begrijpen ervan
+
